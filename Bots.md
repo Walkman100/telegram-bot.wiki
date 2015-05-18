@@ -4,11 +4,11 @@
 | [@yagobot](//telegram.me/yagobot)           | `!`            | 0.12.2  | https://github.com/yagop/telegram-bot      | [@Yago_Perez](//telegram.me/Yago_Perez)             | https://github.com/yagop         |
 | [@HALIX_9000](//telegram.me/HALIX_9000)     | `!`            | 0.12.1  |                                            |                                                     |                                  |
 | [@onobot](//telegram.me/onobot)             | `!`            |         |                                            |                                                     |                                  |
-| [@WalkmanBot](//telegram.me/WalkmanBot)     | `!`            |         | https://github.com/Walkman100/telegram-bot | [@Walkman100](//telegram.me/Walkman100)             | https://github.com/Walkman100    |
-| [@Paco_Tilla_2](//telegram.me/Paco_Tilla_2) | `!`            |         |                                            | [@rutrus](//telegram.me/rutrus)                     |                                  |
-| [@TaliBOT](//telegram.me/TaliBOT)           | `!` (Spanish)  |         |                                            | [@Josepdal](//telegram.me/Josepdal)                 | https://github.com/Josepdal      |
+| [@WalkmanBot](//telegram.me/WalkmanBot)     | `!`            | 0.12.2  | https://github.com/Walkman100/telegram-bot | [@Walkman100](//telegram.me/Walkman100)             | https://github.com/Walkman100    |
+| [@Paco_Tilla_2](//telegram.me/Paco_Tilla_2) | `!`            | 0.12.2  |                                            | [@rutrus](//telegram.me/rutrus)                     |                                  |
+| [@TaliBOT](//telegram.me/TaliBOT)           | `!` (Spanish)  | 0.12.1  |                                            | [@Josepdal](//telegram.me/Josepdal)                 | https://github.com/Josepdal      |
 | [@asiabot](//telegram.me/asiabot)           | `!` (Russian)  |         |                                            | [@christophernolan](//telegram.me/christophernolan) | https://github.com/i-like-a-boss |
-| [@talismanbot](//telegram.me/talismanbot)   | `!`            |         |                                            |                                                     |                                  |
+| [@talismanbot](//telegram.me/talismanbot)   | `!`            | 0.12.2  |                                            |                                                     |                                  |
 
 ### Other bots:
 | Bot Username                            | Command Prefix | Code Repo                                 | Host Telegram Username                  | Host GitHub Username       |
