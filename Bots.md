@@ -9,6 +9,11 @@
  - @talismanbot
 
 ### Other bots:
-
  - @faguette - PHP bot by @kenny0
  - @otouto - bot by @topkecleon
+
+### Bots running on a real user's profile:
+ - @DevPGSV
+ - @Adoosth
+ - @Itaglianocoregiuto
+ - @Empero
