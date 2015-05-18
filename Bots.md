@@ -9,7 +9,7 @@
  - [@talismanbot](//telegram.me/talismanbot)
 
 ### Other bots:
- - [@faguette](//telegram.me/faguette) - PHP bot by [@kenny0](//telegram.me/kenny0)
+ - [@faguette](//telegram.me/faguette) - telegram-kybot by [@kenny0](//telegram.me/kenny0)
  - [@otouto](//telegram.me/otouto) - bot by [@topkecleon](//telegram.me/topkecleon)
 
 ### Bots running on a real user's profile:
