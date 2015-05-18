@@ -1,19 +1,19 @@
 ### Bots running telegram-bot:
- - @yagobot - hosted by @Yago_Perez
- - @HALIX_9000
- - @onobot
- - @WalkmanBot - hosted by @Walkman100
- - @Paco_Tilla_2 - hosted by @rutrus
- - @TaliBOT - Spanish commands bot hosted by @Josepdal
- - @asiabot - Russian commands bot hosted by @christophernolan
- - @talismanbot
+ - [@yagobot](//telegram.me/yagobot) - hosted by [@Yago_Perez](//telegram.me/Yago_Perez)
+ - [@HALIX_9000](//telegram.me/HALIX_9000)
+ - [@onobot](//telegram.me/onobot)
+ - [@WalkmanBot](//telegram.me/WalkmanBot) - hosted by [@Walkman100](//telegram.me/Walkman100)
+ - [@Paco_Tilla_2](//telegram.me/Paco_Tilla_2) - hosted by [@rutrus](//telegram.me/rutrus)
+ - [@TaliBOT](//telegram.me/TaliBOT) - Spanish commands bot hosted by [@Josepdal](//telegram.me/Josepdal)
+ - [@asiabot](//telegram.me/asiabot) - Russian commands bot hosted by [@christophernolan](//telegram.me/christophernolan)
+ - [@talismanbot](//telegram.me/talismanbot)
 
 ### Other bots:
- - @faguette - PHP bot by @kenny0
- - @otouto - bot by @topkecleon
+ - [@faguette](//telegram.me/faguette) - PHP bot by [@kenny0](//telegram.me/kenny0)
+ - [@otouto](//telegram.me/otouto) - bot by [@topkecleon](//telegram.me/topkecleon)
 
 ### Bots running on a real user's profile:
- - @DevPGSV
- - @Adoosth
- - @Itaglianocoregiuto
- - @Empero
+ - [@DevPGSV](//telegram.me/DevPGSV)
+ - [@Adoosth](//telegram.me/Adoosth)
+ - [@Itaglianocoregiuto](//telegram.me/Itaglianocoregiuto)
+ - [@Empero](//telegram.me/Empero)
