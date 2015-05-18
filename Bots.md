@@ -1,8 +1,9 @@
-# Bots running telegram-bot:
+### Bots running telegram-bot:
+ - @yagobot - hosted by @Yago_Perez
+ - @HALIX_9000
+ - 
 
+### Other bots:
 
-# Other bots:
-
-@faguette - PHP bot by @kenny0
-
-@otouto - bot by @topkecleon
+ - @faguette - PHP bot by @kenny0
+ - @otouto - bot by @topkecleon
