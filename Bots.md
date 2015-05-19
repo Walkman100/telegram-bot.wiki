@@ -4,7 +4,7 @@ Bot Username|Command Prefix|Version|Host Telegram Username|Host GitHub Username|
 [@yagobot](//telegram.me/yagobot)|`!`|0.12.2|[@Yago_Perez](//telegram.me/Yago_Perez)|[Yago](https://github.com/yagop)|[yagop/telegram-bot](https://github.com/yagop/telegram-bot)
 [@HALIX_9000](//telegram.me/HALIX_9000)|`!`|0.12.1
 [@onobot](//telegram.me/onobot)|`!`|
-[@WalkmanBot](//telegram.me/WalkmanBot)|`!`|0.12.2|[@Walkman100](//telegram.me/Walkman100)|[░▒▓█│【Walkman】│█▓▒░](https://github.com/Walkman100)|[Walkman100/telegram-bot](https://github.com/Walkman100/telegram-bot)
+[@WalkmanBot](//telegram.me/WalkmanBot)|`!`|0.12.2|[@Walkman100](//telegram.me/Walkman100)|[Walkman100](https://github.com/Walkman100)|[Walkman100/telegram-bot](https://github.com/Walkman100/telegram-bot)
 [@Paco_Tilla_2](//telegram.me/Paco_Tilla_2)|`!`|0.12.2|[@rutrus](//telegram.me/rutrus)
 [@TaliBOT](//telegram.me/TaliBOT)|`!` (Spanish)|0.12.1|[@Josepdal](//telegram.me/Josepdal)|[Josepdal](https://github.com/Josepdal)
 [@asiabot](//telegram.me/asiabot)|`!` (Russian)| |[@christophernolan](//telegram.me/christophernolan)|[Kosov Roman](https://github.com/i-like-a-boss)
