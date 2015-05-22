@@ -5,7 +5,7 @@ Bot Username|Command Prefix|Version|Host Telegram Username|Host GitHub Username|
 [@HALIX_9000](//telegram.me/HALIX_9000)|`!`|0.12.1
 [@onobot](//telegram.me/onobot)|`!`|0.12.2
 [@WalkmanBot](//telegram.me/WalkmanBot)|`!`|0.12.2|[@Walkman100](//telegram.me/Walkman100)|[Walkman100](/Walkman100)|[Walkman100/telegram-bot](/Walkman100/telegram-bot)
-[@Paco_Tilla_2](//telegram.me/Paco_Tilla_2)|`!`|0.12.2|[@rutrus](//telegram.me/rutrus)|[Rutrus](/Rutrus)
+[@Paco_Tilla](//telegram.me/Paco_Tilla_2)|`!`|0.12.2|[@rutrus](//telegram.me/rutrus)|[Rutrus](/Rutrus)
 [@TaliBOT](//telegram.me/TaliBOT)|`!`(Spanish)|0.12.1|[@Josepdal](//telegram.me/Josepdal)|[Josepdal](/Josepdal)
 [@asiabot](//telegram.me/asiabot)|`!`(Russian)| |[@christophernolan](//telegram.me/christophernolan)|[Kosov Roman](/i-like-a-boss)
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
