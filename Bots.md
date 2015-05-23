@@ -16,9 +16,9 @@ Bot Username                         |Command Prefix|Host Telegram Username|Host
 :------------------------------------|:-------------|:---------------------|:-------------------|:--------
 [@faguette](//telegram.me/faguette)  | `#`          |[@kenny0](//telegram.me/kenny0)|[Kenny](/kenniki)|[kenniki/telegram-kybot](/kenniki/telegram-kybot)
 [@otouto](//telegram.me/otouto)      | `!`          |[@topkecleon](//telegram.me/topkecleon)
-[@RoboEd](//telegram.me/RoboEd)      | ???
-[@quizbot](//telegram.me/quizbot)    | ???
-[@telerobot](//telegram.me/telerobot)| None(Russian)|https://tlgrm.ru/robot
+[@RoboEd](//telegram.me/RoboEd)      | ??
+[@quizbot](//telegram.me/quizbot)    | ??
+[@telerobot](//telegram.me/telerobot)| None (Russian)|https://tlgrm.ru/robot
 [@jaconda](//telegram.me/jaconda)    | `!`          |https://jaconda.im/   |Version 0.9.3
 [@CubicUz](//telegram.me/CubicUz)    | None (Uzbek)
 [@netbot](//telegram.me/netbot)      | `#`(Persian)
