@@ -1,6 +1,6 @@
 ### Bots running telegram-bot:
 Bot Username|Command Prefix|Version|Host Telegram Username|Host GitHub Username|Code Repo
-:-----------|:-------------|:------|:---------------------|:-------------------|:--------
+------------|--------------|:-----:|----------------------|:------------------:|:-------:
 [@yagobot](//telegram.me/yagobot)|`!`|0.12.2|[@Yago_Perez](//telegram.me/Yago_Perez)|[Yago](/yagop)|[yagop/telegram-bot](/yagop/telegram-bot)
 [@HALIX_9000](//telegram.me/HALIX_9000)|`!`|0.12.1
 [@onobot](//telegram.me/onobot)|`!`|0.12.2
@@ -13,7 +13,7 @@ Bot Username|Command Prefix|Version|Host Telegram Username|Host GitHub Username|
 
 ### Other bots:
 Bot Username                         |Command Prefix |Host Telegram Username|Host GitHub Username|Code Repo
-:------------------------------------|:--------------|:---------------------|:-------------------|:--------
+-------------------------------------|---------------|----------------------|:------------------:|:-------:
 [@faguette](//telegram.me/faguette)  | `#`           |[@kenny0](//telegram.me/kenny0)|[Kenny](/kenniki)|[kenniki/telegram-kybot](/kenniki/telegram-kybot)
 [@otouto](//telegram.me/otouto)      | `!`           |[@topkecleon](//telegram.me/topkecleon)
 [@RoboEd](//telegram.me/RoboEd)      | ??
@@ -26,7 +26,7 @@ Bot Username                         |Command Prefix |Host Telegram Username|Hos
 
 ### Bots running on a real user's profile:
 Host/Bot  Telegram Username      |Command Prefix|Version|Host GitHub Username|
-:--------------------------------|:-------------|:------|:-------------------|
+---------------------------------|--------------|:-----:|:------------------:|
 [@DevPGSV](//telegram.me/DevPGSV)| `!`          |       |[Pablo García de los Salmones](/DevPGSV)
 [@Adoosth](//telegram.me/Adoosth)| `!`          |       |                    |
 [@Empero](//telegram.me/Empero)  | `!`          |0.12.2 |[Alireza Hamoony](/hmon)|
