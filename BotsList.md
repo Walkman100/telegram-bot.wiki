@@ -3,9 +3,9 @@
  - [@HALIX_9000](//telegram.me/HALIX_9000)
  - [@onobot](//telegram.me/onobot)
  - [@WalkmanBot](//telegram.me/WalkmanBot) - hosted by [@Walkman100](//telegram.me/Walkman100)
- - [@Paco_Tilla_2](//telegram.me/Paco_Tilla_2) - hosted by [@rutrus](//telegram.me/rutrus)
+ - [@Paco_Tilla](//telegram.me/Paco_Tilla_2) - hosted by [@rutrus](//telegram.me/rutrus)
  - [@TaliBOT](//telegram.me/TaliBOT) - Spanish commands, hosted by [@Josepdal](//telegram.me/Josepdal)
- - [@asiabot](//telegram.me/asiabot) - Russian commands, hosted by [@christophernolan](//telegram.me/christophernolan)
+ - [@panda_bot](//telegram.me/panda_bot) - Russian commands, hosted by [@christophernolan](//telegram.me/christophernolan)
  - [@talismanbot](//telegram.me/talismanbot)
 
 ### Other bots:
