@@ -8,3 +8,4 @@
 - @telerobot
 - @quizbot
 - @leprobot
+- @RoboEd
