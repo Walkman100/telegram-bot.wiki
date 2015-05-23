@@ -23,6 +23,7 @@ Bot Username                         |Command Prefix |Host Telegram Username|Hos
 [@CubicUz](//telegram.me/CubicUz)    | None (Uzbek)
 [@netbot](//telegram.me/netbot)      | `#`(Persian)
 [@toucan](//telegram.me/toucan)      | `!`(Persian)  |[@alirezamika](//telegram.me/alirezamika)
+(`?? = didn't respond`)
 
 ### Bots running on a real user's profile:
 Host/Bot  Telegram Username      |Command Prefix|Version|Host GitHub Username|
