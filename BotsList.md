@@ -1,7 +1,6 @@
 ### Bots running telegram-bot:
  - [@yagobot](//telegram.me/yagobot) - hosted by [@Yago_Perez](//telegram.me/Yago_Perez)
  - [@HALIX_9000](//telegram.me/HALIX_9000)
- - [@onobot](//telegram.me/onobot)
  - [@WalkmanBot](//telegram.me/WalkmanBot) - hosted by [@Walkman100](//telegram.me/Walkman100)
  - [@Paco_Tilla](//telegram.me/Paco_Tilla_2) - hosted by [@rutrus](//telegram.me/rutrus)
  - [@TaliBOT](//telegram.me/TaliBOT) - Spanish commands, hosted by [@Josepdal](//telegram.me/Josepdal)
