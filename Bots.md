@@ -18,8 +18,8 @@ Bot Username                         |Command Prefix|Host Telegram Username|Host
 [@otouto](//telegram.me/otouto)      | `!`          |[@topkecleon](//telegram.me/topkecleon)
 [@RoboEd](//telegram.me/RoboEd)      | ???
 [@quizbot](//telegram.me/quizbot)    | ???
-[@telerobot](//telegram.me/telerobot)| ???(Name is Робот Антон, which is Russian)
-[@jaconda](//telegram.me/jaconda)    | `!`
+[@telerobot](//telegram.me/telerobot)| None(Russian)|https://tlgrm.ru/robot
+[@jaconda](//telegram.me/jaconda)    | `!`          |https://jaconda.im/   |Version 0.9.3
 [@CubicUz](//telegram.me/CubicUz)    | None (Uzbek)
 [@netbot](//telegram.me/netbot)      | `#`(Persian)
 [@toucan](//telegram.me/toucan)      | `!`(Persian) |[@alirezamika](//telegram.me/alirezamika)
