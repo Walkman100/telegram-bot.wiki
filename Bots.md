@@ -10,6 +10,7 @@ Bot Username|Command Prefix|Version|Host Telegram Username|Host GitHub Username|
 [@panda_bot](//telegram.me/panda_bot)|`!`(Russian)| |[@christophernolan](//telegram.me/christophernolan)|[Kosov Roman](/i-like-a-boss)
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
 [@Leprobot](//telegram.me/Leprobot)|`!`(help is in english, other commands are Russian)|0.12.2
+[@telerobot](//telegram.me/telerobot)|None (Russian)||Info: https://tlgrm.ru/robot
 
 ### Other bots:
 Bot Username                         |Command Prefix |Host Telegram Username|Host GitHub Username|Code Repo
@@ -18,7 +19,6 @@ Bot Username                         |Command Prefix |Host Telegram Username|Hos
 [@otouto](//telegram.me/otouto)      | `!`           |[@topkecleon](//telegram.me/topkecleon)
 [@RoboEd](//telegram.me/RoboEd)      | ??
 [@quizbot](//telegram.me/quizbot)    | ??
-[@telerobot](//telegram.me/telerobot)| None (Russian)|Info: https://tlgrm.ru/robot
 [@jaconda](//telegram.me/jaconda)    | `!`           |Info: https://jaconda.im/   |Version: 0.9.3
 [@CubicUz](//telegram.me/CubicUz)    | None (Uzbek)
 [@netbot](//telegram.me/netbot)      | `#`(Persian)
