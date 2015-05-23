@@ -1,1 +1,3 @@
 - @qsdk_bot (nonexistent???)
+- @BenderBot
+- @clippy
