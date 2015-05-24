@@ -1,0 +1,1 @@
+Please see the [official wiki](/yagop/telegram-bot/wiki) first before looking here.
