@@ -38,7 +38,7 @@ cd telegram-bot
 ./launch.sh # Will ask you for a phone number & confirmation code.
 ```
 ### One command
-To install everything on this page (except new user) in one command on debian-based distros, use: (useful for VPS deployment)
+To install everything on this page (except new user) in one command on Debian-based distributions, use: (useful for VPS deployment)
 ```sh
 sudo apt-get update; sudo apt-get upgrade -y --force-yes; sudo apt-get dist-upgrade -y --force-yes; sudo apt-get install libreadline-dev libconfig-dev libssl-dev lua5.2 liblua5.2-dev libevent-dev make unzip git redis-server -y --force-yes; git clone https://github.com/yagop/telegram-bot.git && cd telegram-bot && ./launch.sh install && ./launch.sh
 ```
