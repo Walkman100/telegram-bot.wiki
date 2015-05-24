@@ -7,7 +7,7 @@ Bot Username|Command Prefix|Version|Host Telegram Username|Host GitHub Username|
 [@WalkmanBot](//telegram.me/WalkmanBot)|`!`|0.12.2|[@Walkman100](//telegram.me/Walkman100)|[Walkman100](/Walkman100)|[Walkman100/telegram-bot](/Walkman100/telegram-bot)
 [@Paco_Tilla](//telegram.me/Paco_Tilla)|`!`|0.12.2|[@rutrus](//telegram.me/rutrus)|[Rutrus](/Rutrus)|[rutrus/telegram-bot-plus](/rutrus/telegram-bot-plus)
 [@TaliBOT](//telegram.me/TaliBOT)|`!`(Spanish)|0.12.1|[@Josepdal](//telegram.me/Josepdal)|[Josepdal](/Josepdal)
-[@panda_bot](//telegram.me/panda_bot)|`!`(Russian)| |[@christophernolan](//telegram.me/christophernolan)|[Kosov Roman](/i-like-a-boss)
+[@panda_bot](//telegram.me/panda_bot)|`!`(Russian)| |[@christophernolan](//telegram.me/christophernolan)|[Kosov Roman](/i-like-a-boss)|[i-like-a-boss/telegram-bot-lua-plugins](/i-like-a-boss/telegram-bot-lua-plugins)
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
 [@Leprobot](//telegram.me/Leprobot)|`!`(help is in english, other commands are Russian)|0.12.2
 [@telerobot](//telegram.me/telerobot)|None (Russian)|0.9.3|Info: https://tlgrm.ru/robot
