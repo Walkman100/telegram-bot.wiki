@@ -10,7 +10,7 @@ Now close the SSH session and log in to the new user that you set up (or logout 
 
 ## Installation
 ### Dependencies
-If you are on debian, use the following commands:
+If you are on a Debian-based distribution, use the following commands:
 ```bash
 sudo apt-get update
 sudo apt-get upgrade
