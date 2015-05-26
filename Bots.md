@@ -32,6 +32,6 @@ Host/Bot  Telegram Username      |Command Prefix|Version|Host GitHub Username|
 [@Adoosth](//telegram.me/Adoosth)| `!`          |       |                    |
 [@Empero](//telegram.me/Empero)  | `!`          |0.12.2 |[Alireza Hamoony](/hmon)|
 [@webgardi](//telegram.me/webgardi)| `!`
-[@LagElias](//telegram.me/LagElias)| `!`
+[@LagElias](//telegram.me/LagElias)| `!`        |0.12.2
 
 Official table [here](/yagop/telegram-bot/wiki/Bots)
