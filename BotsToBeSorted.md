@@ -1,3 +1,7 @@
 - @qsdk_bot (nonexistent???)
 - @BenderBot
 - @clippy
+- @boottelegramkike
+- @mmtBot
+- @Dennx_Bot - owned by @DennyDai
+- @TARS_bot - owned by @DDF95
