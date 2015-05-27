@@ -6,3 +6,4 @@
 - @Dennx_Bot - owned by @DennyDai
 - @TARS_bot - owned by @DDF95
 - @botscout - owned by @rutrus
+- @Theblood
