@@ -2,7 +2,7 @@
 Bot Username|Command Prefix|Version|Host Telegram Username|Host GitHub Username|Code Repo
 ------------|--------------|:-----:|----------------------|:------------------:|:-------:
 [@yagobot](//telegram.me/yagobot)|`!`|0.12.2|[@Yago_Perez](//telegram.me/Yago_Perez)|[Yago](/yagop)|[yagop/telegram-bot](/yagop/telegram-bot)
-[@HALIX_9000](//telegram.me/HALIX_9000)|`!`|0.12.1
+[@HALIX_9000](//telegram.me/HALIX_9000)|`!`|0.12.1||[LibreLabUCM](/LibreLabUCM)
 [@onobot](//telegram.me/onobot)|`!`|0.12.2
 [@WalkmanBot](//telegram.me/WalkmanBot)|`!`|0.12.2|[@Walkman100](//telegram.me/Walkman100)|[Walkman100](/Walkman100)|[Walkman100/telegram-bot](/Walkman100/telegram-bot)
 [@Paco_Tilla](//telegram.me/Paco_Tilla)|`!`|0.12.2|[@rutrus](//telegram.me/rutrus)|[Rutrus](/Rutrus)|[rutrus/telegram-bot-plus](/rutrus/telegram-bot-plus)
@@ -11,6 +11,7 @@ Bot Username|Command Prefix|Version|Host Telegram Username|Host GitHub Username|
 [@talismanbot](//telegram.me/talismanbot)|`!`|0.12.2
 [@Leprobot](//telegram.me/Leprobot)|`!`(help is in english, other commands are Russian)|0.12.2
 [@telerobot](//telegram.me/telerobot)|None (Russian)|0.9.3|Info: https://tlgrm.ru/robot
+[@WhaleWhale](//telegram.me/whalewhale)|`!`|0.12.2|[@sp_99](//telegram.me/sp_99)|[sp-99](/sp-99)
 
 ### Other bots:
 Bot Username                         |Command Prefix |Host Telegram Username|Host GitHub Username|Code Repo
